@@ -130,11 +130,11 @@ h2{font-size:clamp(30px,4vw,38px);margin-bottom:34px}
 
 <script>
 {
-const E=[["welcome","01 · Welcome","The 15% code, your coffees by name and the subscription."],["campaign","02 · Campaign","A seasonal coffee, told like a story."],["cart","03 · Abandoned cart","The cart, and a reason to subscribe."]];
+const E=[["welcome","01 · Welcome","The 15% code, two coffees by name and your Denver story."],["campaign","02 · Campaign","HUCK Instant: good coffee, anywhere."],["cart","03 · Abandoned cart","The cart, and Instant to take it along."]];
 const C=[
-["01 · Welcome","The offer and the code sit inside images, and two buttons still read \"Button Text\" and \"Custom\" from the template.","Live text for the code, your coffees with name, notes and price, and the subscription explained.","The offer reads in every inbox, and the first click lands on a bag of coffee."],
-["02 · Campaign","I haven't received a campaign yet, so this is a model for your next send.","One coffee up front, with origin, notes and a brewing tip.","Readers learn why to buy, not only how much they save."],
-["03 · Abandoned cart","I couldn't test this flow from the outside, so it may not be running today.","The product, the price, one button back to the cart, and the subscription as the next step.","Brings back people who were one click away from buying."]];
+["01 · Welcome","The offer and the code sit inside images, and two buttons still read \"Button Text\" and \"Custom\" from the template.","Live text for the code, two coffees with notes and price, and your Denver roots.","The offer reads in every inbox, and the first click lands on a bag of coffee."],
+["02 · Campaign","I haven't received a campaign yet, so this is a model for your next send.","HUCK Instant up front, two blends with price and a 3-step how-to.","Readers learn why to buy, not only how much they save."],
+["03 · Abandoned cart","I couldn't test this flow from the outside, so it may not be running today.","The product, size and price, one button back to the cart, and the Instant version of the same blend.","Brings back people who were one click away from buying."]];
 document.getElementById("cards").innerHTML=E.map(e=>`<div class="card"><div class="view"><div class="sc"><img src="img/${e[0]}.png" alt="${e[1]}" style="width:100%;display:block"></div></div><h3>${e[1]}</h3><p>${e[2]}</p></div>`).join("");
 document.getElementById("ch").innerHTML=C.map(c=>`<div class="ch"><div class="p"><div class="num">${c[0].toUpperCase()}</div><div class="row"><div class="k">Today</div><p class="t">${c[1]}</p></div><div class="row"><div class="k">The redesign</div><p class="t">${c[2]}</p></div></div><div class="r"><div class="k">Expected result</div><p>${c[3]}</p></div></div>`).join("");
 const V=[...document.querySelectorAll(".view")];
