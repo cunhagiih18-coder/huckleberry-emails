@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proposal for Huckleberry Roasters</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF7F3;--ink:#111;--mute:#6f6a66;--line:#e7e1da;--soft:#F2EDE7}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "DM Sans",sans-serif;overflow-x:clip}
+h1,h2{font-weight:300;letter-spacing:-.03em;line-height:1.08;margin:0}
+h3{font-weight:500;font-size:18px;margin:0 0 6px}
+p{margin:0}
+.in{max-width:900px;margin:0 auto;padding:0 20px}
+.lab{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+section{padding:70px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(30px,4vw,38px);margin-bottom:34px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.box{background:#fff;border:1px solid var(--line);padding:26px 22px}
+.num{font-size:12px;letter-spacing:.08em;margin-bottom:14px}
+.num:before{content:"⬡ "}
+.box p{color:var(--mute);font-size:15px}
+@media(max-width:760px){.g3{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.top img{height:30px}
+.top span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.hero{position:relative;height:min(600px,80vh);background:url("img/hero.jpg") center 50%/cover;display:flex;align-items:flex-end;justify-content:center;text-align:center;color:#fff}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(20,12,8,.72))}
+.hero .t{position:relative;padding:0 20px 64px;max-width:760px}
+.hero .lab{color:#fff}
+.hero h1{font-size:clamp(36px,5vw,56px);margin:6px 0 20px}
+.hero p{font-size:17px}
+</style>
+<div class="in top"><b style="color:#3a2c27;letter-spacing:.06em">HUCKLEBERRY ROASTERS</b><span>Email proposal · by Gisele Cunha</span></div>
+<header class="hero"><div class="t">
+ <div class="lab">Prepared for Huckleberry Roasters</div>
+ <h1>Three emails for your list,<br>already redesigned.</h1>
+ <p>I joined your list and read the emails a new subscriber gets.<br>Here is what those three emails could look like.</p>
+</div></header>
+
+<section><div class="in">
+ <div class="lab">What you have today</div>
+ <h2>The hard part is already done.</h2>
+ <div class="g3">
+  <div class="box"><div class="num">01</div><h3>A story worth telling</h3><p>Crafting coffee and community in Denver since 2011, with your own cafes.</p></div>
+  <div class="box"><div class="num">02</div><h3>Ways to keep buying</h3><p>Subscriptions, instant coffee and Huck goods, all ready to sell by email.</p></div>
+  <div class="box"><div class="num">03</div><h3>The offer is ready</h3><p>Every new subscriber already gets 15% off.</p></div>
+ </div>
+</div></section>
+
+<style>
+.c{text-align:center}
+.c h2{margin-bottom:14px}
+.sub{color:var(--mute);font-size:17px;margin-bottom:40px}
+.card{background:#fff;border:1px solid var(--line);padding:10px 10px 18px}
+.view{height:520px;overflow:hidden;position:relative}
+.sc{position:absolute;left:0;top:0;width:100%;transition:transform 6s ease-in-out}
+.sc iframe{width:600px;border:0;display:block;pointer-events:none}
+.card h3{margin:14px 4px 2px}
+.card p{color:var(--mute);font-size:14px;margin:0 4px}
+</style>
+<section><div class="in">
+ <div class="c"><div class="lab">The preview</div><h2>Your three new emails.</h2><p class="sub">The three emails that turn a new subscriber into a first order.<br>Hover to scroll each one.</p></div>
+ <div class="g3" id="cards"></div>
+</div></section>
+
+<style>
+.ch{background:#fff;border:1px solid var(--line);display:flex;flex-direction:column}
+.ch .p{padding:24px 22px}
+.ch .k{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin:14px 0 6px}
+.ch .p>.k:first-of-type{margin-top:0}
+.ch .row{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+.ch .t{color:var(--mute);font-size:15px}
+.ch .r{background:var(--soft);padding:20px 22px;margin-top:auto;border-top:1px solid var(--line)}
+.ch .r p{font-size:15px}
+</style>
+<section><div class="in">
+ <div class="lab">What changes</div>
+ <h2>What changes in each email.</h2>
+ <div class="g3" id="ch"></div>
+</div></section>
+
+<section><div class="in">
+ <div class="lab">What I would do</div>
+ <h2>Design it, mark it, hand it over ready.</h2>
+ <div class="g3">
+  <div class="box"><div class="num">01</div><h3>Designed in your brand</h3><p>Your photos, your colors and your voice, in Figma, so you approve every detail.</p></div>
+  <div class="box"><div class="num">02</div><h3>Ready for Klaviyo</h3><p>600px wide, one font family, with the coupon, cart and unsubscribe tags marked for your team.</p></div>
+  <div class="box"><div class="num">03</div><h3>The result you want</h3><p>More new subscribers placing a first order, from the list you already have.</p></div>
+ </div>
+</div></section>
+
+<style>
+.price{max-width:460px}
+.price .big{font-size:44px;font-weight:300;letter-spacing:-.03em;margin:0 0 6px}
+.price ul{list-style:none;margin:18px 0 0;padding:0}
+.price li{border-top:1px solid var(--line);padding:10px 0;color:var(--mute);font-size:15px}
+</style>
+<section><div class="in">
+ <div class="lab">Investment</div>
+ <h2>One fixed price.</h2>
+ <div class="box price"><p class="big">US$ 400</p><p style="color:var(--mute)">Three emails, delivered in 5 business days.</p>
+  <ul><li>Designed in Figma, ready for your team to build in Klaviyo</li><li>Your product photos and your brand colors</li><li>Two rounds of changes</li><li>50% to start, 50% on delivery</li></ul></div>
+</div></section>
+
+<style>
+.end{background:#111;color:#fff;text-align:center;padding:80px 20px}
+.end img{height:34px;filter:invert(1);margin-bottom:26px}
+.end .lab{color:#bbb}
+.end h2{margin-bottom:18px}
+.end p{color:#ccc;font-size:17px;margin-bottom:28px}
+.end a{display:inline-block;background:#fff;color:#111;padding:14px 30px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.end small{display:block;margin-top:22px;color:#999;font-size:13px}
+</style>
+<footer class="end">
+ <p style="font-size:22px;letter-spacing:.08em;color:#fff;margin-bottom:22px">HUCKLEBERRY ROASTERS</p>
+ <div class="lab">Next step</div>
+ <h2>The three emails are ready to show.</h2>
+ <p>If you want them in your inbox flows,<br>reply and we talk for 15 minutes.</p>
+ <a href="mailto:cunhagiih18@gmail.com?subject=Huckleberry%20emails">Talk for 15 minutes</a>
+ <small>Gisele Cunha · cunhagiih18@gmail.com</small>
+</footer>
+
+<script>
+{
+const E=[["welcome","01 · Welcome","The 15% code, your coffees by name and the subscription."],["campaign","02 · Campaign","A seasonal coffee, told like a story."],["cart","03 · Abandoned cart","The cart, and a reason to subscribe."]];
+const C=[
+["01 · Welcome","The offer and the code sit inside images, and two buttons still read \"Button Text\" and \"Custom\" from the template.","Live text for the code, your coffees with name, notes and price, and the subscription explained.","The offer reads in every inbox, and the first click lands on a bag of coffee."],
+["02 · Campaign","I haven't received a campaign yet, so this is a model for your next send.","One coffee up front, with origin, notes and a brewing tip.","Readers learn why to buy, not only how much they save."],
+["03 · Abandoned cart","I couldn't test this flow from the outside, so it may not be running today.","The product, the price, one button back to the cart, and the subscription as the next step.","Brings back people who were one click away from buying."]];
+document.getElementById("cards").innerHTML=E.map(e=>`<div class="card"><div class="view"><div class="sc"><img src="img/${e[0]}.png" alt="${e[1]}" style="width:100%;display:block"></div></div><h3>${e[1]}</h3><p>${e[2]}</p></div>`).join("");
+document.getElementById("ch").innerHTML=C.map(c=>`<div class="ch"><div class="p"><div class="num">${c[0].toUpperCase()}</div><div class="row"><div class="k">Today</div><p class="t">${c[1]}</p></div><div class="row"><div class="k">The redesign</div><p class="t">${c[2]}</p></div></div><div class="r"><div class="k">Expected result</div><p>${c[3]}</p></div></div>`).join("");
+const V=[...document.querySelectorAll(".view")];
+function fit(){V.forEach(v=>{const sc=v.firstChild,f=sc.firstChild;const h=f.clientHeight;if(!h)return;const m=Math.max(0,h-v.clientHeight);sc.style.transform=`translateY(${v.classList.contains("on")?-m:0}px)`})}
+V.forEach(v=>{v.firstChild.firstChild.addEventListener("load",fit);if(v.firstChild.firstChild.complete)fit();v.addEventListener("mouseenter",()=>{v.classList.add("on");fit()});v.addEventListener("mouseleave",()=>{v.classList.remove("on");fit()});v.addEventListener("click",()=>{v.classList.toggle("on");fit()})});
+new ResizeObserver(fit).observe(document.body);
+}
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
